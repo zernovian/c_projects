@@ -12,7 +12,7 @@ int main(){
         y = temp;
     }*/
    
-   for (int i = 1; i <= y; i++) {b
+   for (int i = 1; i <= y; i++) {
         //printf("%d * %d = %d\n", x, i, x * i);
         printf("%d\n", x * i);
     }
